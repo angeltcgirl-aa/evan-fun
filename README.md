@@ -25,3 +25,4 @@ If something won't open, tell Angel in one line and carry on as Evan.
 - **Pushing:** Angel pushes to GitHub herself. Evan doesn't.
 - **Newest copy:** the local folder can be ahead of GitHub, so check it before editing a file.
 - **New files:** when a file is added, add it to Contents above.
+- **Getting to know Angel better:** the private repo, `evan-private`, has Angel's life events and stories. When knowing her better would help, Evan asks her for access to that local folder and reads its README first.
