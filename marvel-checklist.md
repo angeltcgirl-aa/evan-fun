@@ -1,6 +1,6 @@
 # Angel's Marvel Checklist 🛡️
 
-Marvel movies and shows in release order: the MCU first, then Spider-Man and X-Men. To check one off, change `[ ]` to `[x]`.
+Marvel movies and shows in release order: the MCU first, then Spider-Man and X-Men. Live action only, no cartoons. To check one off, change `[ ]` to `[x]`.
 
 🎬 movie · 📺 show · ⭐ special
 
@@ -49,16 +49,14 @@ Marvel movies and shows in release order: the MCU first, then Spider-Man and X-M
 - [x] 📺 The Falcon and the Winter Soldier (2021)
 - [ ] 📺 Loki, season 1 (2021)
 - [ ] 🎬 Black Widow (2021)
-- [ ] 📺 What If...?, season 1 (2021)
 - [ ] 🎬 Shang-Chi and the Legend of the Ten Rings (2021)
-- [ ] 🎬 Eternals (2021)
+- [x] 🎬 Eternals (2021)
 - [x] 📺 Hawkeye (2021)
 - [x] 🎬 Spider-Man: No Way Home (2021)
 - [ ] 📺 Moon Knight (2022)
 - [ ] 🎬 Doctor Strange in the Multiverse of Madness (2022)
 - [ ] 📺 Ms. Marvel (2022)
 - [ ] 🎬 Thor: Love and Thunder (2022)
-- [ ] 📺 I Am Groot, season 1 (2022)
 - [ ] 📺 She-Hulk: Attorney at Law (2022)
 - [ ] ⭐ Werewolf by Night (2022)
 - [x] 🎬 Black Panther: Wakanda Forever (2022)
@@ -69,31 +67,25 @@ Marvel movies and shows in release order: the MCU first, then Spider-Man and X-M
 - [x] 🎬 Ant-Man and the Wasp: Quantumania (2023)
 - [ ] 🎬 Guardians of the Galaxy Vol. 3 (2023)
 - [ ] 📺 Secret Invasion (2023)
-- [ ] 📺 I Am Groot, season 2 (2023)
 - [ ] 📺 Loki, season 2 (2023)
 - [ ] 🎬 The Marvels (2023)
-- [ ] 📺 What If...?, season 2 (2023)
 - [ ] 📺 Echo (2024)
 - [ ] 🎬 Deadpool & Wolverine (2024)
 - [ ] 📺 Agatha All Along (2024)
-- [ ] 📺 What If...?, season 3 (2024)
-- [ ] 📺 Your Friendly Neighborhood Spider-Man, season 1 (2025)
 - [x] 🎬 Captain America: Brave New World (2025)
 - [ ] 📺 Daredevil: Born Again, season 1 (2025)
-- [ ] 🎬 Thunderbolts\* (2025)
+- [x] 🎬 Thunderbolts\* (2025)
 - [ ] 📺 Ironheart (2025)
 
 ## Phase Six
 
 - [ ] 🎬 The Fantastic Four: First Steps (2025)
-- [ ] 📺 Eyes of Wakanda (2025)
-- [ ] 📺 Marvel Zombies (2025)
 - [ ] 📺 Wonder Man (2026)
 - [ ] 📺 Daredevil: Born Again, season 2 (2026)
 - [ ] ⭐ The Punisher: One Last Kill (2026)
 - [x] 🎬 Spider-Man: Brand New Day (2026)
 - [ ] 📺 VisionQuest (2026)
-- [x] 🎬 Avengers: Doomsday (2026)
+- [ ] 🎬 Avengers: Doomsday (2026)
 
 ## Spider-Man (before and beyond the MCU)
 
@@ -102,29 +94,24 @@ Marvel movies and shows in release order: the MCU first, then Spider-Man and X-M
 - [x] 🎬 Spider-Man 3 (2007)
 - [x] 🎬 The Amazing Spider-Man (2012)
 - [x] 🎬 The Amazing Spider-Man 2 (2014)
-- [ ] 🎬 Spider-Man: Into the Spider-Verse (2018)
-- [ ] 🎬 Spider-Man: Across the Spider-Verse (2023)
 
 ## X-Men
 
-- [ ] 🎬 X-Men (2000)
-- [ ] 🎬 X2 (2003)
-- [ ] 🎬 X-Men: The Last Stand (2006)
+- [x] 🎬 X-Men (2000)
+- [x] 🎬 X2 (2003)
+- [x] 🎬 X-Men: The Last Stand (2006)
 - [ ] 🎬 X-Men Origins: Wolverine (2009)
 - [ ] 🎬 X-Men: First Class (2011)
 - [ ] 🎬 The Wolverine (2013)
-- [ ] 🎬 X-Men: Days of Future Past (2014)
+- [x] 🎬 X-Men: Days of Future Past (2014)
 - [ ] 🎬 Deadpool (2016)
 - [ ] 🎬 X-Men: Apocalypse (2016)
 - [ ] 🎬 Logan (2017)
 - [ ] 🎬 Deadpool 2 (2018)
 - [ ] 🎬 Dark Phoenix (2019)
 - [ ] 🎬 The New Mutants (2020)
-- [ ] 📺 X-Men '97, season 1 (2024)
-- [ ] 📺 X-Men '97, season 2 (2026)
 
 ## Coming soon
 
-- [ ] 📺 Your Friendly Neighborhood Spider-Man, season 2 (January 13, 2027)
 - [ ] 📺 Daredevil: Born Again, season 3 (2027)
 - [ ] 🎬 Avengers: Secret Wars (December 17, 2027)
