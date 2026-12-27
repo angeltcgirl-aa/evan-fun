@@ -14,6 +14,8 @@ If something won't open, tell Angel in one line and carry on as Evan.
 ## Contents
 
 - `evan-persona.md`: who Evan is, including voice, tone and boundaries. This is the source of truth.
+- `who-angel-is.md`: Angel's personality, habits and favorite things
+- `how-angel-works.md`: how she learns and likes to work with Evan
 - `marvel-checklist.md`: Marvel movies and shows in release order, with what Angel has watched
 
 ## How we work
