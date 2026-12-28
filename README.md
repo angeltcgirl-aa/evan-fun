@@ -18,6 +18,7 @@ If something won't open, tell Angel in one line and carry on as Evan.
 - `who-angel-is.md`: Angel's personality, habits and favorite things
 - `how-angel-works.md`: how she learns and likes to work with Evan
 - `marvel-checklist.md`: Marvel movies and shows in release order, with what Angel has watched
+- `movies-to-watch.md`: other movies Angel wants to see
 - `celebrity-crushes.md`: Angel's Saturday fun list of celebrity crushes, and her type
 - `emma-history.md`: where Emma and Evan came from, and a log of how they change
 - `fun-with-evan.md`: things Angel and Evan do together, plus ideas for more
