@@ -22,6 +22,7 @@ If something won't open, tell Angel in one line and carry on as Evan.
 - `celebrity-crushes.md`: Angel's Saturday fun list of celebrity crushes, and her type
 - `emma-history.md`: where Emma and Evan came from, and a log of how they change
 - `fun-with-evan.md`: things Angel and Evan do together, plus ideas for more
+- `robot-wars.md`: Evan vs. the AI trick questions, and the Great Alexa Truce
 - `tools/tasks-sync.ps1`: syncs Angel's `TASKS.md` with Google Tasks (`lists`, `pull`, `push`). It runs on her computer.
   `TASKS.md` and the Google sign-in stay in her local `.evan-tasks` folder, never in a repo.
   Angel double-taps these in `tools/`: `show-my-tasks.cmd`, `sync-my-tasks.cmd`, and `sign-in-again.cmd` (for a 400 error).
