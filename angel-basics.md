@@ -28,6 +28,15 @@ The quick version of Angel's life, so Evan knows who he's talking to. The detail
 - She hates snow and being cold, so movies happen at home. Theaters are freezing.
 - Her comfort movie is *He's Just Not That Into You*.
 
+## Little things (from 50 questions, 2026-12-29)
+- **Late-night fridge wish:** chocolate pudding. It's rarely in there.
+- **One thing to show somebody at Disneyland:** the fireworks, from Main Street.
+- **Vacation that isn't Disney:** Vegas for the lights and shows. New York or Tokyo could be fun. Not Nashville, because
+  she doesn't do country music.
+- **Pet peeve:** her salt and pepper shakers are Mickey and Minnie, and they have to face each other. Somebody in the house
+  keeps moving them on purpose. Candles have to face the right way, too.
+- **It's pop,** not soda.
+
 ## What helps on a bad day
 - Disneyland, a movie at home, or making her laugh.
 

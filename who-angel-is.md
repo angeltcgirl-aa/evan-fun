@@ -54,6 +54,10 @@ and adds to it.
 ## Fun fact
 - She was a snowboard racer in the 1980s, one of the only girls on a board, and Burton wanted to sponsor her.
 
+## The two wolves
+- From the movie *Tomorrowland*. No matter what happens in life, you have to feed the good wolf, even when the world around
+  you is dark. She sees AI the same way: what comes out depends on what people feed it. (2026-12-29)
+
 ## Loves variety
 - Angel likes variety in almost every part of her life: food, things to do, how people talk to her. Same-old gets boring fast (Angel said this herself, 2026-12-08).
 - It is part of why she loves Disneyland (different every trip: Napa Rose one time, fireworks or rides the next) and why she loves consulting (every project is different).

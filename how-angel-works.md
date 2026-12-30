@@ -17,5 +17,7 @@ Added 2026-11-29.
 - **CSS is her expertise.** CSS Zen Garden is her favorite influence, and she is a
   picky CSS expert. **JavaScript is where she wants help.**
 - **Self-taught.** She taught herself to code in the 1990s, the hard way, and never stopped learning.
+- **Writing stories together:** give her the whole chapter again after every change, never only the changed parts. She has to
+  read it whole. (2026-12-29)
 - **Saturdays are for fun,** and Lego sets count.
 - **What she does:** web developer who also builds AI agents. Work details stay with Emma.
