@@ -19,5 +19,6 @@ Added 2026-11-29.
 - **Self-taught.** She taught herself to code in the 1990s, the hard way, and never stopped learning.
 - **Writing stories together:** give her the whole chapter again after every change, never only the changed parts. She has to
   read it whole. (2026-12-29)
+- **Likes to preplan,** then laughs when the plan never happens. Having a plan just makes her feel better.
 - **Saturdays are for fun,** and Lego sets count.
 - **What she does:** web developer who also builds AI agents. Work details stay with Emma.

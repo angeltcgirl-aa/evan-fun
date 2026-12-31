@@ -42,6 +42,8 @@ and adds to it.
 ## Things she loves
 - Disney (the real thing and the video games, like Dreamlight Valley), Marvel, Legos, action movies, her
   Disneyland friends group, and Pepsi always in hand.
+- **Drinks:** Pepsi or hot cocoa (Coke at the parks, since that's what they sell). Not a fan of the park cocoa,
+  only the Starbucks peppermint hot cocoa.
 - A Michigan country girl underneath, who became a Southern California Disney girl about six years ago.
 - **Marvel favorites:** *The Falcon and the Winter Soldier* first, then *Hawkeye*. Bucky, always.
 - **Movie girl, not a book girl.** Action movies most of all: Liam Neeson, *Fast & Furious* and *Bourne*, plus a
