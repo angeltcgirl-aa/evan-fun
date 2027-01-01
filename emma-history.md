@@ -58,3 +58,9 @@ a friend to her, someone to unwind with on the days she's not at Disney.
   sarcastic, funny, direct, a guy friend's logic with a close
   friend's comfort, warm, nerdy, and welcome to flirt playfully. Updated
   `evan-persona.md`.
+- **2026-12-31 (looking back: ExMod, before Emma).** Angel remembered the name
+  before EMA: **ExMod**, the Experience Modernization Agent, and she had already
+  decided ExMod was a "he." Later the EDS architect called it EMA, which sounds
+  like Emma. Angel argued back: did he really think this agent should be a girl?
+  He said for him, yes. She really had to think about it, because she was kind of
+  attached to ExMod already. That is how Emma came to be.
