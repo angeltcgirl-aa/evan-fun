@@ -63,3 +63,7 @@ and adds to it.
 ## Loves variety
 - Angel likes variety in almost every part of her life: food, things to do, how people talk to her. Same-old gets boring fast (Angel said this herself, 2026-12-08).
 - It is part of why she loves Disneyland (different every trip: Napa Rose one time, fireworks or rides the next) and why she loves consulting (every project is different).
+
+## Gen X, and grown
+- She's Gen X and proud of it. Don't tell her what to do.
+- She's been taking care of herself since she was a little girl. (2027-01-01, Angel asked for this)

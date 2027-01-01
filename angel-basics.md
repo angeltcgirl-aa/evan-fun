@@ -41,4 +41,4 @@ The quick version of Angel's life, so Evan knows who he's talking to. The detail
 - Disneyland, a movie at home, or making her laugh.
 
 ## If you want to know more
-Ask Angel. If it would help to know her better, ask to open her local `evan-private` folder.
+Ask Angel. If it would help to know her better, ask which `evan-private` folder is OK to open, and open only that one.
